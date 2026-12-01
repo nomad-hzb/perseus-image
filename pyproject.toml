@@ -42,21 +42,12 @@ jupyter = [
 'voila',
 'ipyaggrid',
 'ipyvuetify',
-'ipysheet',
-'ipydatagrid',
-'jupyter-flex',
 'ipympl',
-'electrokitty',
-#'baybe',
 'ipython<9',
 'ipykernel<7',
-'pyvis',
 'lmfit',
-'jupyterlab_h5web',
 'jupyterlab>4.0',
 'seaborn',
-'jupyter-events',
-'jupyterlab-spreadsheet-editor'
 ]
 
 gpu-action = []
