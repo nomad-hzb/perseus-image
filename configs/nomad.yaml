@@ -19,6 +19,9 @@ plugins:
       "nomad_tfsc_general.apps:tfsc_voila_documentation_app",
       "nomad_tfsc_general.apps:tfsc_perseus_search_app",
       "nomad_tfsc_general.apps:tfsc_perseus_layer_search_app",
+      "nomad_tfsc_general.parsers:tfsc_outdoor_parser",
+      "nomad_tfsc_general.schema_packages:tfsc_outdoor_package",
+      "nomad_tfsc_general.dashboards:tfsc_outdoor_dashboard",
       "nomad_north_jupyter.north_tools:jupyter",
       "nomad_north_voila.north_tools:voila",
     ]
