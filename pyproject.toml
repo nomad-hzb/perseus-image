@@ -38,6 +38,8 @@ plugins = [
   "perovskite-solar-cell-database @ git+https://github.com/FAIRmat-NFDI/nomad-perovskite-solar-cells-database.git",
   "nomad-baseclasses @ git+https://github.com/nomad-hzb/nomad-baseclasses.git",
   "nomad-tfsc-general @ git+https://github.com/nomad-hzb/nomad-tfsc-general.git",
+  # The ISOS standards and AppliedStandard, for the outdoor stability workflow.
+  'nomad-pv-stability-standards @ git+https://github.com/FAIRmat-NFDI/nomad-pv-stability-standards.git',
 ]
 
 jupyter = [
