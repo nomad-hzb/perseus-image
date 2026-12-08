@@ -21,7 +21,7 @@ readme = "README.md"
 requires-python = ">=3.11"
 license = { file = "LICENSE" }
 dependencies = [
-  "nomad-lab[infrastructure]==2.0.1",
+  "nomad-lab[infrastructure]==2.0.2",
   "dash>=4,<5",
   "a2wsgi>=1.10",
 ]
@@ -34,7 +34,7 @@ repository = "https://github.com/nomad-hzb/perseus-image"
 plugins = [
   "nomad-north-jupyter>=0.2.6",
   "nomad-north-voila>=0.1.15",
-  "nomad-gui==2.0.1",
+  "nomad-gui==2.0.2",
   "perovskite-solar-cell-database @ git+https://github.com/FAIRmat-NFDI/nomad-perovskite-solar-cells-database.git",
   "nomad-baseclasses @ git+https://github.com/nomad-hzb/nomad-baseclasses.git",
   "nomad-tfsc-general @ git+https://github.com/nomad-hzb/nomad-tfsc-general.git",
@@ -57,7 +57,7 @@ jupyter = [
 gpu-action = []
 cpu-action = []
 
-dev = ["nomad-lab[infrastructure, dev]==2.0.1"]
+dev = ["nomad-lab[infrastructure, dev]==2.0.2"]
 
 [tool.uv]
 extra-index-url = [
