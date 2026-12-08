@@ -24,6 +24,8 @@ plugins:
       "nomad_tfsc_general.dashboards:tfsc_outdoor_dashboard",
       "nomad_north_jupyter.north_tools:jupyter",
       "nomad_north_voila.north_tools:voila",
+      "nomad_pv_stability_standards.schema_packages:schema_package_entry_point",
+      "nomad_pv_stability_standards.example_uploads:example_upload_entry_point",
     ]
     options:
       nomad_north_jupyter.north_tools:jupyter:
